@@ -1,0 +1,13 @@
+{
+	"version": 1,
+	"changelists": [
+		{
+			"guid": "00000000000000000000000000000000",
+			"description": "Default Uncontrolled Changelist",
+			"files": [
+				"C:/Chapter/Chapter2/test05/Content/StarterContent/HDRI/HDRI_Epic_Courtyard_Daylight.uasset",
+				"C:/Chapter/Chapter2/test05/Content/__ExternalActors__/ThirdPerson/Maps/ThirdPersonMap/8/PW/0MWPAY1YWT41EQSHR85RPH.uasset"
+			]
+		}
+	]
+}

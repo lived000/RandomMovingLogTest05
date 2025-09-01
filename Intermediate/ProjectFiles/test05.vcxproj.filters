@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <None Include="..\..\test05.uproject" />
+    <Filter Include="Source">
+      <UniqueIdentifier>{F31BBDD1-B3E8-3BCC-9652-680E16935819}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Source\test05.Target.cs">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="..\..\Source\test05Editor.Target.cs">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="..\..\.vsconfig" />
+    <Filter Include="Config">
+      <UniqueIdentifier>{FA535FFB-25E1-3D20-B416-52F9BE21E06E}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Config\DefaultEditor.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultEditorPerProjectUserSettings.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultEngine.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultGame.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultInput.ini">
+      <Filter>Config</Filter>
+    </None>
+    <Filter Include="Source\test05">
+      <UniqueIdentifier>{1C45708B-42A9-3AF9-AB19-3BB490863247}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\test05\MyActor.cpp">
+      <Filter>Source\test05</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\test05\MyActor.h">
+      <Filter>Source\test05</Filter>
+    </ClCompile>
+    <None Include="..\..\Source\test05\test05.Build.cs">
+      <Filter>Source\test05</Filter>
+    </None>
+    <ClCompile Include="..\..\Source\test05\test05.cpp">
+      <Filter>Source\test05</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\test05\test05.h">
+      <Filter>Source\test05</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\test05\test05Character.cpp">
+      <Filter>Source\test05</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\test05\test05Character.h">
+      <Filter>Source\test05</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\test05\test05GameMode.cpp">
+      <Filter>Source\test05</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\test05\test05GameMode.h">
+      <Filter>Source\test05</Filter>
+    </ClCompile>
+    <None Include="cpp.hint" />
+  </ItemGroup>
+</Project>
